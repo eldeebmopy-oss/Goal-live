@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اتصل بنا — GoalLive</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet" />
+  <style>body { background:#0D1117; color:#E6EDF3; font-family:'Cairo',sans-serif; }</style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <main class="max-w-2xl mx-auto px-4 py-12 space-y-6 flex-1 w-full">
+    <a href="index.html" class="inline-block text-sm font-bold text-emerald-400 hover:underline">← العودة إلى GoalLive</a>
+    <h1 class="text-3xl font-black">اتصل بنا</h1>
+    <p class="text-slate-300 text-sm">للاستفسارات الإعلانية، الرعايات، أو الدعم الفني، تواصل معنا عبر البريد الإلكتروني: <span class="text-emerald-400 font-mono">contact@yourdomain.com</span></p>
+    <form class="bg-[#161B22] border border-[#262E3A] rounded-2xl p-5 space-y-4">
+      <div>
+        <label class="block text-xs font-bold text-slate-400 mb-1">الاسم</label>
+        <input type="text" required class="w-full bg-[#1C232E] border border-[#262E3A] rounded-xl px-3 py-2 text-sm" />
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-400 mb-1">البريد الإلكتروني</label>
+        <input type="email" required class="w-full bg-[#1C232E] border border-[#262E3A] rounded-xl px-3 py-2 text-sm" />
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-400 mb-1">الرسالة</label>
+        <textarea rows="4" required class="w-full bg-[#1C232E] border border-[#262E3A] rounded-xl px-3 py-2 text-sm"></textarea>
+      </div>
+      <button type="submit" class="px-5 py-2.5 rounded-xl bg-emerald-500 text-slate-950 font-extrabold text-sm">إرسال الرسالة</button>
+    </form>
+  </main>
+</body>
+</html>
