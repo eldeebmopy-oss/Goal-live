@@ -6,7 +6,7 @@
  * 3. يُفضّل تمرير الطلبات عبر Cloudflare Worker أو Backend بسيط لحماية المفتاح.
  */
 const GOALLIVE_API_CONFIG = {
-  apiKey: 'YOUR_API_FOOTBALL_KEY',
+  apiKey: 'e66c37d73509325bef089a3c198a15f2',
   baseUrl: 'https://v3.football.api-sports.io',
   timezone: 'Asia/Kuwait',
   autoRefreshSeconds: 60
